@@ -1,0 +1,44 @@
+[
+  {
+    "component": "teamone",
+    "componentPrimaryName": "The Voyager",
+    "templateID": 804401,
+    "entities": [
+      {
+        "word": "NYC",
+        "wgID": 104401,
+        "wgName": "CITY",
+        "templateID": 804401,
+        "entityInfo": {
+          "geo": {
+            "lat": 40.71427,
+            "long": -74.00597,
+            "city": "New York City",
+            "state": "New York",
+            "country": "United States"
+          }
+        },
+        "componentName": "teamone",
+        "entityType": "CITY",
+        "sourceID": "word",
+        "description": "resolved city",
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "NYC",
+        "relevanceScore": 90,
+        "sourceValue": 0,
+        "index": 0,
+        "primaryID": "word"
+      }
+    ],
+    "query": "Tourist attractions in NYC",
+    "componentEnabled": true,
+    "keyword": ["tourist attractions"],
+    "disambiguationType": 1,
+    "time": "2026-08-24T05:10:09.121Z",
+    "quickView": 3,
+    "queryRegex": "(tourist attractions|things to do|places to visit|landmarks|sights|points of interest) in CITY",
+    "componentType": "internal"
+  }
+]
